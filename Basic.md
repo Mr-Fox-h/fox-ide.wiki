@@ -30,7 +30,7 @@ If you want to create a file on your project, move your cursor by arrow keys, an
 
 Congratulations! You create your first file in __FOX IDE__!
 
-## How to write a code?
+## How to write?
 
 You can open a project and you can make a file, now it's time to write some code. Open a file, and press `i` / `a` to write some code.
 
