@@ -4,15 +4,15 @@ Now it's time to start!
 
 ## How to open FOX IDE?
 
-If you installed and you want to open that, you need to open a simple _Terminal_ / _CMD_ and run `nvim` command.
+If you installed __FOX IDE__ and you want to open it, you need to open a simple _Terminal_ / _CMD_ and run `nvim` command.
 
-> NOTE: For the first time, you need to update all plugins. After that you need to close the Neovim editor by `:q` command. [check this out](https://github.com/Mr-Fox-h/fox-ide/wiki/FOX-IDE#install).
+> NOTE: For the first time, you need to update all plugins. After that you need to restart that. [check this out](https://github.com/Mr-Fox-h/fox-ide/wiki/FOX-IDE#install).
 
-Now you are ready to write some code.
+Now your IDE is ready to use.
 
 ## How to open a project?
 
-If you want to open a project in __FOX IDE__, you need to open your _Terminal_ / _CMD_ then move to your project directory. Then open __FOX IDE__. After that move your cursor by arrow keys on `Open project here` or press `o` on your keyboard. Now you have a file explorer tree on the left side of your screen. Then move your cursor by arrow keys and select your file by pressing `Enter`.
+If you want to open a project in __FOX IDE__, you need to open your _Terminal_ / _CMD_, then move to your project directory. Next open __FOX IDE__. After that, move your cursor by arrow keys on `Open project here` or press `o` on your keyboard. Now you have a file explorer tree on the left side of your screen. Then move your cursor by arrow keys and select your file by pressing `Enter`.
 
 ![how-to-open-a-project](https://raw.githubusercontent.com/Mr-Fox-h/fox-ide/main/IMG/wiki/1.png)
 
