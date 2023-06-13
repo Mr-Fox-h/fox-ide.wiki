@@ -1,1 +1,1 @@
-Welcome to the fox-ide wiki!
+Hello people on the internet, welcome to the __FOX IDE__ wiki.
