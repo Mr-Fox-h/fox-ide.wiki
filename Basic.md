@@ -14,7 +14,7 @@ Now you are ready to write some code.
 
 If you want to open a project in __FOX IDE__, you need to open your _Terminal_ / _CMD_ then move to your project directory. Then open __FOX IDE__. After that move your cursor by arrow keys on `Open project here` or press `o` on your keyboard. Now you have a file explorer tree on the left side of your screen. Then move your cursor by arrow keys and select your file by pressing `Enter`.
 
-![]()
+![how-to-open-a-project](https://raw.githubusercontent.com/Mr-Fox-h/fox-ide/main/IMG/wiki/1.png)
 
 Now you open your file on a buffer tab.
 
@@ -26,7 +26,7 @@ If you want to back to your file explorer, you can use your mouse or press `Alt 
 
 If you want to create a file on your project, move your cursor by arrow keys on `New file` or press `e` on your keyboard. Then press `esc` and write this command `:w YOUR_FILE_NAME.YOUR_FORMAT_FILE`.
 
-![]()
+![how-to-create-a-file](https://raw.githubusercontent.com/Mr-Fox-h/fox-ide/main/IMG/wiki/2.png)
 
 
 
